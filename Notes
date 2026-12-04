@@ -5,8 +5,11 @@ Bitni koncepti/oblasti:
 3. IN proverava vrednost u listi vrednosti, LIKE proverava da li je npr substring u promenljivoj
 4. WILDCARD karakteri (%, _)
 5. Boolean aggregation
-6. CASE WHEN izraz
+6. CASE WHEN izraz (oblika sa CASE promenljiva, ili sa CASE when uslove then ..)
 7. Implicit type conversion, ne mora uvek CAST sa datumima npr
 8. Datumske funkcije: TIMESTAMPDIFF, DATEDIFF, +/- INTEVAL, 
 9. Anti join: opservacije iz jedne tabele kojih nema u drugoj - NOT EXISTS / LEFT JOIN + IS NULL
 10. Korelisani podupit : 
+11. SARGability (Search Argument Ability) is very important for SQL performance optimization. Npr., where date <= 2026-01-01 and date >= 2020-06-01 umesto year() + month()
+12. Three-Valued Logic (3VL) - True / False / Unknown . Kada je potrebno ukljuciti NULL vrednosti, potreban je IS NULL uslov. X != "Vrednost" nije dovoljno
+13. Kombinovanje COUNT (DISTINCT CASE WHEN), SUM sa DISTINCT i CASE WHEN ...
