@@ -8,6 +8,7 @@ Bitni koncepti/oblasti:
 6. CASE WHEN izraz (oblika sa CASE promenljiva, ili sa CASE when uslove then ..)
 7. Implicit type conversion, ne mora uvek CAST sa datumima npr
 8. Datumske funkcije: TIMESTAMPDIFF, DATEDIFF, +/- INTEVAL, DATE_FORMAT
+9. Datumi generalno, razlika izmedju date/datetime , npr <= '2026-01-01' ukoliko je vrednost datetime, poredi sa '2026-01-01 00:00:00' sto znaci dan manje
 9. Anti join: opservacije iz jedne tabele kojih nema u drugoj - NOT EXISTS / LEFT JOIN + IS NULL
 10. Korelisani podupit : 
 11. SARGability (Search Argument Ability) is very important for SQL performance optimization. Npr., where date <= 2026-01-01 and date >= 2020-06-01 umesto year() + month()
