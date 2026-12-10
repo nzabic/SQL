@@ -13,6 +13,6 @@ Bitni koncepti/oblasti:
 10. Korelisani podupit : 
 11. SARGability (Search Argument Ability) is very important for SQL performance optimization. Npr., where date <= 2026-01-01 and date >= 2020-06-01 umesto year() + month()
 12. Three-Valued Logic (3VL) - True / False / Unknown . Kada je potrebno ukljuciti NULL vrednosti, potreban je IS NULL uslov. X != "Vrednost" nije dovoljno
-13. Kombinovanje COUNT (DISTINCT CASE WHEN), SUM sa DISTINCT i CASE WHEN ...
+13. CONDITIONAL AGGREGATION: Kombinovanje COUNT (DISTINCT CASE WHEN), SUM sa DISTINCT i CASE WHEN ...
 14. WINDOW funkcije: sintaksta, redosled kada se izvrsavaju (posle group by )
 15. SET operatori: Union, Except, Intersect
