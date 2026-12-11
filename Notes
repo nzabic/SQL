@@ -17,3 +17,4 @@ Bitni koncepti/oblasti:
 14. WINDOW funkcije: sintaksta, redosled kada se izvrsavaju (posle group by )
 15. SET operatori: Union, Except, Intersect
 16. Ako je ime promenljive neka od rezervisanih reci, koristi `` da bi bila interpretirana kao promenljiva. Npr sum(`int`) za promenljivu imena int
+17. Case-sensitive pretraga, npr pozicija slova INSTR(BINARY var, substr) , binary pretvara string u binarni string (druga opcija je CAST(expression AS BINARY), pa onda funkcija)
