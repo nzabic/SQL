@@ -1,7 +1,7 @@
 Bitni koncepti/oblasti:
 
 1. CAST  - Moze CAST(X AS UNSIGNED), ne moze AS INT
-2. String funkcije: substring_index, substring
+2. STRING funkcije: substring_index, substring, instr, replace
 3. IN proverava vrednost u listi vrednosti, LIKE proverava da li je npr substring u promenljivoj
 4. WILDCARD karakteri (%, _)
 5. Boolean aggregation
